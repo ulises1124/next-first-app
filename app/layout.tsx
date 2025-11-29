@@ -36,3 +36,4 @@ export default function RootLayout({
     </html>
   );
 }
+// comentario de prueba para ver si se actualiza el commit
